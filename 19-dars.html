@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <style>
+        input {
+            transition: 0.5s;
+            border-radius: 5px;
+        }
+
+        input:focus-visible {
+            outline: -webkit-focus-ring-color auto 0px;
+        }
+    </style>
+</head>
+
+<body id="body">
+    <span>parol</span>
+    <input id="matn" type="password" oninput="bajar()" placeholder="kamida 8 belgi yozing">
+    <button onclick="yarat()">ok</button>
+    <script>
+        function bajar() {
+            let inputOzi = document.getElementById('matn')
+            let uzunlik = inputOzi.value.length // matnda nechta belgi borligini aniqlaydi
+            if (uzunlik < 8) {
+                inputOzi.style.border = "5px solid red"
+            }
+            else {
+                inputOzi.style.border = "5px solid lightgreen"
+            }
+
+            if ("ASLBEK" == "Aslbek") { // false
+            }
+        }
+
+        function yarat() {
+            let hh = document.createElement('h1')
+            let hhNode = document.createTextNode("Salom")
+            hh.append(hhNode)
+            let body = document.getElementById('body')
+            body.appendChild(hh)
+        }
+    </script>
+</body>
+
+</html> 
